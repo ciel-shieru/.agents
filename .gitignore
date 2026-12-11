@@ -1,3 +1,19 @@
+# Ignore everything (all files and folders at any depth) by default...
 **/*
+
+# ...except this file...
 !.gitignore
+
+# ...and the individual skill folders under skills/.
+# Git cannot re-include files under an excluded directory, so the skills/
+# directory path itself must be un-ignored for traversal. Everything
+# directly under skills/ stays ignored (stray files); only the explicitly
+# listed individual skill folders and their contents are tracked.
+!skills/
+skills/*
+!skills/adr-writer/
 !skills/adr-writer/**
+!skills/gh-release/
+!skills/gh-release/**
+!skills/manager/
+!skills/manager/**
